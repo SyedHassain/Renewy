@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Renewy</string>
+    <string name="title_activity_main">Renewy</string>
+    <string name="package_name">com.renewy.tracker</string>
+    <string name="custom_url_scheme">com.renewy.tracker</string>
+</resources>
